@@ -1,0 +1,6 @@
+# Proxy Extra Rules
+# 用途：在 RULE-SET, China / ChinaIPs 等直连规则集之前覆盖指定域名，强制走代理。
+# 本地接入方式：rule-providers 增加 ProxyExtra，rules 中置于 RULE-SET, China 之前。
+payload:
+  - 'DOMAIN-SUFFIX,metatrader4.com'
+  - 'DOMAIN-SUFFIX,metatrader5.com'
