@@ -63,3 +63,21 @@ payload:
 
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,opencode.dev
+
+# ==============================
+# Bitwarden 官方域名
+# ==============================
+
+  - DOMAIN-SUFFIX,bitwarden.com
+  - DOMAIN-SUFFIX,bitwarden.net
+  - DOMAIN-SUFFIX,bitwarden.eu
+  - DOMAIN-SUFFIX,btwrdn.co
+  - DOMAIN-SUFFIX,btwrdn.com
+
+# ==============================
+# 指定站点直连
+# ==============================
+
+  - DOMAIN-SUFFIX,kkfaka.xyz
+  - DOMAIN-SUFFIX,kkfeiai.com
+  - DOMAIN-SUFFIX,aikkcc.com
