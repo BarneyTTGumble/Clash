@@ -23,6 +23,8 @@ payload:
   - DOMAIN-SUFFIX,ecmarkets.live
   - DOMAIN-SUFFIX,binance.com
   - DOMAIN-SUFFIX,binance.vision
+  # Binance Android
+  - PROCESS-NAME,com.binance.dev
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,binancefuture.com
 
